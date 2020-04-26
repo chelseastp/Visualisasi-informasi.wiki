@@ -69,7 +69,7 @@ Untuk menambah suatu grafik visualisasi lagi, Kita perlu menyusun layout dalam C
 ![](10.PNG)
 
 Untuk membuat visualisasi penjualan baru, update file controllers/Visin.php seperti berikut:
-![](<img src="07.PNG">)
+![](img src="07.PNG")
 
 Update juga pada file view/visin.php menjadi seperti kode berikut:
 ![](<img src="08.PNG"> ![](<img src="09.PNG">))
