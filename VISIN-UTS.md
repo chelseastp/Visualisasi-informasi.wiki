@@ -66,7 +66,7 @@ Nama id dari elemen yang akan digunakan sebagai container grafik.
     ...
 
 Untuk menambah suatu grafik visualisasi lagi, Kita perlu menyusun layout dalam Codeigniter yang kita buat Update file pada views > visin.php menjadi seperti kode berikut:
-![](<img src="10.PNG">)
+![](10.PNG)
 
 Untuk membuat visualisasi penjualan baru, update file controllers/Visin.php seperti berikut:
 ![](<img src="07.PNG">)
